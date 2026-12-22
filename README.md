@@ -2,8 +2,18 @@
 
 [![CI](https://github.com/VonLuqi/modo-simples/actions/workflows/ci.yml/badge.svg)](https://github.com/VonLuqi/modo-simples/actions/workflows/ci.yml)
 
-Script JavaScript injetável de **acessibilidade cognitiva** (Projeto Integrador 2025 · Senac).  
-Licença **MIT** · versão **1.1.0**.
+Um recurso de acessibilidade que se adiciona a um site para deixá-lo mais fácil de usar. O projeto nasceu no Projeto Integrador 2025 do Senac, feito em equipe, para quem encontra barreiras em sites, como pessoas idosas, com TDAH ou no espectro autista.
+
+**[Ver funcionando](https://modo-simples-exemplo.vercel.app/examples/index.html)**. A página de demonstração é um protótipo de estudo com a marca do Senac, não o site oficial.
+
+O visitante abre o painel no botão flutuante e pode:
+
+- escolher um perfil pronto: Modo Simples, baixa visão, dislexia, TDAH, epilepsia ou teclado;
+- ouvir o conteúdo da página em voz alta;
+- aumentar o texto, mudar o contraste e ligar a régua de leitura;
+- usar lupa de texto, teclado virtual, grade de mouse ou comandos de voz (nos navegadores que aceitam).
+
+Licença **MIT** · versão **2.0.0**. Daqui para baixo, o texto é para quem vai instalar ou programar.
 
 Inclui:
 
