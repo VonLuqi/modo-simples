@@ -7,18 +7,12 @@ Fonte: *1. Proposta de Projeto 2025.docx*
 | Campo | Valor |
 | --- | --- |
 | Turma | 028.2025.126 |
-| Professora | Jô Ferreira |
 | Tema principal | Acessibilidade para plataformas digitais |
 | Tema do grupo | Implementação do Modo Simplificado / Modo Simples em plataformas digitais |
 
 ## Equipe
 
-- Lucas Frederico Soares de Aragão
-- Márcio José da Silva Junior
-- Flavio Magno Fulgencio Junior
-- Juliana Gomes
-- Larisse Aparecida de Rezende Silva
-- Reynaldo Julio Lara Rodriguez
+Projeto em equipe: Lucas Frederico Soares de Aragão e mais cinco colegas da turma.
 
 ## Objetivo
 

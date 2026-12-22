@@ -441,25 +441,25 @@ Qualquer item novo só entra se a equipe reabrir explicitamente este freeze.
 
 ## 9. Donos por frente (F0-T03 · 2026-09-10)
 
-Proposta inicial com base no histórico Git (Lucas → lib; Flavio → páginas). Ajustar se a equipe redistribuir.
+Proposta inicial com base no histórico Git (Lucas → lib; Colega A → páginas). Ajustar se a equipe redistribuir.
 
-| Frente                         | Responsável                      | Backup                                             | Notas                                                 |
-| ------------------------------ | -------------------------------- | -------------------------------------------------- | ----------------------------------------------------- |
-| Páginas HTML/CSS (`examples/`) | Flavio Magno Fulgencio Junior    | Juliana Gomes · Larisse Aparecida de Rezende Silva | Cursos, Pesquisa, unificar nav/assets                 |
-| Biblioteca JS (`src/`)         | Lucas Frederico Soares de Aragão | Márcio José da Silva Junior                        | Build, heurísticas, fallback, **UI painel (F2-T08+)** |
-| Testes / a11y                  | Márcio José da Silva Junior      | Lucas Frederico Soares de Aragão                   | Unitários, checklist a11y, smoke                      |
-| Documentação (`doc/`)          | Reynaldo Julio Lara Rodriguez    | Lucas Frederico Soares de Aragão                   | Guia integração, status, inventário                   |
-| Apresentação / estudo de caso  | Juliana Gomes                    | Larisse Aparecida de Rezende Silva · Flavio        | Roteiro usuários, slides, demo                        |
+| Frente                         | Responsável                      | Backup                           | Notas                                                 |
+| ------------------------------ | -------------------------------- | -------------------------------- | ----------------------------------------------------- |
+| Páginas HTML/CSS (`examples/`) | Colega A                         | Colega B · Colega C              | Cursos, Pesquisa, unificar nav/assets                 |
+| Biblioteca JS (`src/`)         | Lucas Frederico Soares de Aragão | Colega D                         | Build, heurísticas, fallback, **UI painel (F2-T08+)** |
+| Testes / a11y                  | Colega D                         | Lucas Frederico Soares de Aragão | Unitários, checklist a11y, smoke                      |
+| Documentação (`doc/`)          | Colega E                         | Lucas Frederico Soares de Aragão | Guia integração, status, inventário                   |
+| Apresentação / estudo de caso  | Colega B                         | Colega C · Colega A              | Roteiro usuários, slides, demo                        |
 
 ### RACI resumido
 
-| Entrega                | R        | A      | C                | I     |
-| ---------------------- | -------- | ------ | ---------------- | ----- |
-| Protótipo páginas      | Flavio   | Equipe | Juliana, Larisse | Todos |
-| Lib Modo Simples       | Lucas    | Equipe | Márcio           | Todos |
-| Testes / a11y          | Márcio   | Lucas  | Flavio           | Todos |
-| Docs                   | Reynaldo | Lucas  | Todos            | —     |
-| Banca / estudo de caso | Juliana  | Equipe | Larisse, Flavio  | Todos |
+| Entrega                | R        | A      | C                  | I     |
+| ---------------------- | -------- | ------ | ------------------ | ----- |
+| Protótipo páginas      | Colega A | Equipe | Colega B, Colega C | Todos |
+| Lib Modo Simples       | Lucas    | Equipe | Colega D           | Todos |
+| Testes / a11y          | Colega D | Lucas  | Colega A           | Todos |
+| Docs                   | Colega E | Lucas  | Todos              | —     |
+| Banca / estudo de caso | Colega B | Equipe | Colega C, Colega A | Todos |
 
 R = faz · A = responde pela qualidade · C = consulta · I = informado
 

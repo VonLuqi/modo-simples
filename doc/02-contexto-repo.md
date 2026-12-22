@@ -33,7 +33,7 @@ Um **script JavaScript injetável** de acessibilidade cognitiva que adiciona um 
 | Modelo para devs             | Lib `src/` → bundle `dist/modo-simples(.min).js` + guia + hello + bookmarklet   |
 | Inclusão cognitiva           | Painel a11y, temas, Lexend, régua, TTS, ARIA, teclado, `prefers-reduced-motion` |
 
-Equipe (proposta): Lucas F. S. de Aragão · Márcio J. da Silva Junior · Flavio Magno Fulgencio Junior · Juliana Gomes · Larisse A. de Rezende Silva · Reynaldo J. Lara Rodriguez. Professora: Jô Ferreira.
+Equipe (proposta): Lucas F. S. de Aragão e mais cinco colegas.
 
 ---
 
