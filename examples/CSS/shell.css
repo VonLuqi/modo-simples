@@ -68,6 +68,18 @@ a:hover {
   outline-offset: 2px;
 }
 
+/* Aviso das páginas de exemplo: fora de header/aside e sem "banner" na classe, para o Modo Simples não ocultar */
+.demo-notice {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
